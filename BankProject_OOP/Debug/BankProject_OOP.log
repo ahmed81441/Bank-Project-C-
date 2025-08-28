@@ -1,0 +1,37 @@
+﻿  BankProject_OOP.cpp
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(74,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(88,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(102,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(113,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(126,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(140,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(154,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(173,31): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(190,27): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(199,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(217,16): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsBankClient.h(102,1): warning C4715: 'clsBankClient::Find': not all control paths return a value
+BankProject_OOP.obj : error LNK2019: unresolved external symbol "public: __thiscall clsPerson::~clsPerson(void)" (??1clsPerson@@QAE@XZ) referenced in function __unwindfunclet$??0clsBankClient@@QAE@W4enMode@0@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@11111N@Z$10
+C:\Users\Ahmed\source\repos\BankProject_OOP\Debug\BankProject_OOP.exe : fatal error LNK1120: 1 unresolved externals

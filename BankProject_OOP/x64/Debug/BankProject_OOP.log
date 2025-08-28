@@ -1,0 +1,71 @@
+﻿  BankProject_OOP.cpp
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(43,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(48,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(60,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(197,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(328,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsString.h(376,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsUtil.h(64,5): warning C4102: 'defualt': unreferenced label
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsUser.h(125,16): warning C4091: 'static ': ignored on left of 'clsUser::stLoginInfo' when no variable is declared
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsUser.h(140,14): warning C4091: 'static ': ignored on left of 'clsUser::enPermessions' when no variable is declared
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsUser.h(28,62): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsInputValidate.h(112,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsInputValidate.h(116,26): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsBankClient.h(285,10): warning C4244: 'return': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsTotalBalancesScreen.h(56,54): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsTransactionsMenuScreen.h(16,14): warning C4091: 'static ': ignored on left of 'clsTransactionsMenuScreen::enTransactionMenuChoices' when no variable is declared
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsFindUserScreen.h(32,20): warning C4129: 'F': unrecognized character escape sequence
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsManageUsersScreen.h(16,14): warning C4091: 'static ': ignored on left of 'clsManageUsersScreen::enManageUsersChoices' when no variable is declared
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsCurrenciesListScreen.h(22,31): warning C4129: 'C': unrecognized character escape sequence
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsUpdateCurrencyRate.h(42,47): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsCurrencyCalculatorScreen.h(60,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsCurrencyMainMenu.h(15,14): warning C4091: 'static ': ignored on left of 'clsCurrencyMainMenu::enMainMenu' when no variable is declared
+  (compiling source file 'BankProject_OOP.cpp')
+  
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsUser.h(206,1): warning C4715: 'clsUser::Find': not all control paths return a value
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsBankClient.h(252,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsBankClient.h(228,1): warning C4715: 'clsBankClient::Find': not all control paths return a value
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsUser.h(251,1): warning C4715: 'clsUser::Save': not all control paths return a value
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsUser.h(227,1): warning C4715: 'clsUser::Find': not all control paths return a value
+C:\Users\Ahmed\source\repos\BankProject_OOP\BankProject_OOP\clsCurrency.h(137,1): warning C4715: 'clsCurrency::FindByCurrencyCode': not all control paths return a value
+  BankProject_OOP.vcxproj -> C:\Users\Ahmed\source\repos\BankProject_OOP\x64\Debug\BankProject_OOP.exe

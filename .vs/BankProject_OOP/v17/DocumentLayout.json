@@ -1,0 +1,42 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ahmed\\source\\repos\\BankProject_OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3643CB3-177E-4A40-99F0-01D3C9DFB946}|BankProject_OOP\\BankProject_OOP.vcxproj|C:\\Users\\Ahmed\\source\\repos\\BankProject_OOP\\BankProject_OOP\\BankProject_OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D3643CB3-177E-4A40-99F0-01D3C9DFB946}|BankProject_OOP\\BankProject_OOP.vcxproj|solutionrelative:BankProject_OOP\\BankProject_OOP.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankProject_OOP.cpp",
+              "DocumentMoniker": "C:\\Users\\Ahmed\\source\\repos\\BankProject_OOP\\BankProject_OOP\\BankProject_OOP.cpp",
+              "RelativeDocumentMoniker": "BankProject_OOP\\BankProject_OOP.cpp",
+              "ToolTip": "C:\\Users\\Ahmed\\source\\repos\\BankProject_OOP\\BankProject_OOP\\BankProject_OOP.cpp",
+              "RelativeToolTip": "BankProject_OOP\\BankProject_OOP.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-22T10:30:31.823Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
